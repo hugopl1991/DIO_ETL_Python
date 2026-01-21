@@ -1,0 +1,32 @@
+[
+  {
+    "UserID": 1,
+    "name": "Naruto",
+    "news": [
+      {
+        "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+        "description": "Naruto, investir é essencial para garantir um futuro financeiro mais seguro e estável."
+      }
+    ]
+  },
+  {
+    "UserID": 2,
+    "name": "Hinata",
+    "news": [
+      {
+        "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+        "description": "Hinata, investir é essencial para garantir um futuro financeiro mais seguro e estável."
+      }
+    ]
+  },
+  {
+    "UserID": 3,
+    "name": "Sakura",
+    "news": [
+      {
+        "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+        "description": "Sakura, investir é essencial para garantir um futuro financeiro mais seguro e estável."
+      }
+    ]
+  }
+]
